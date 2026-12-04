@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!--# Hi, I'm Semra 👋
+Hi, I'm Semra
 
 I'm a Computer Engineering student interested in software development, problem-solving, and building practical applications.
 
